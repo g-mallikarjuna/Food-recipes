@@ -1,0 +1,69 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 2px;
+}
+main{
+    display: flex;
+    gap: 10px;
+}
+.section-outer-container{
+    border: 1px solid #d0cfcf;
+    padding: 3px;
+    margin-left: -1px;
+    width: 25%;
+    max-height: 100vh;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+}
+.section-outer-container > button{
+    border: 1px solid #d7d4d4;
+    padding: 5px;
+    background-color: rgb(181, 235, 99,30);
+}
+.section-outer-container > button:hover{
+    cursor: pointer;
+    opacity: 0.70;
+}
+
+.dish-info,.dish-heading,.section-container,.section-instructions{
+    width: 100%;
+}
+.dish-heading > div{
+    border: 1px solid;
+    border-radius: 10px;
+    width:  95%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+.dish-heading > div > img{
+    width: 25%;
+    height: auto;
+    object-fit: cover;
+}
+.dish-heading > div > h1{
+    margin: auto;
+    font-family: "Inter",sans-serif;
+}
+
+.section-container >div,
+.section-instructions>div{
+    border: 1px solid #404040;
+    border-radius: 10px;
+    width: 95%;
+    padding: 5px;
+}
+.section-container > div > h1,
+.section-instructions > div > h1{
+    font-family: "Poppins",sans-serif;
+}
+
+.section-container > div > ul > li::marker,
+.section-instructions > div > ul > li::marker{
+    color: #52da36;
+    font-size: 1.2rem;
+}
